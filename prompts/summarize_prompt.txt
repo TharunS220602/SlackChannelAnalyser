@@ -1,0 +1,28 @@
+Please analyze and summarize the following Slack messages from {channel_name} over the {time_range} period:
+
+{formatted_messages}
+
+Write a natural, conversational summary for Slack. DO NOT use markdown headers (no #, ##, ###, ####).
+
+Use this casual format:
+
+*What's been happening:*
+• Main conversations and topics (use bullet points)
+• Keep it conversational and easy to read
+
+*Key highlights:*
+• Important decisions or announcements
+• Action items that came up
+• Anything urgent or time-sensitive
+
+*Team vibes:*
+• Overall activity level and sentiment
+• Any celebrations or notable moments
+
+FORMATTING RULES:
+- Use *text* for bold (NOT **text** and NO markdown headers like ### or ####)
+- Use _text_ for italics
+- Use • for bullet points (not -)
+- Keep it casual and conversational - write like you're updating a teammate
+- NO numbered lists or formal report structure
+- Use emoji where appropriate to make it friendlier 😊 
